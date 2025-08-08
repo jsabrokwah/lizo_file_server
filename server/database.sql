@@ -1,4 +1,4 @@
-CREATE DATABASE lizodb;
+-- CREATE DATABASE lizodb;
 
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 

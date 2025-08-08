@@ -3,7 +3,7 @@
 ## Application Overview
 **Open-source app:** Lizo File Server – a PERN (PostgreSQL, Express, React, Node.js) application for file upload, download, and management.
 
-**GitHub Repository:** https://github.com/Calebosam/aws-hackathon
+**GitHub Repository:** https://github.com/jsabrokwah/lizo_file_server.git
 
 ## Lab Objective
 Deploy a secure, scalable three-tier web application using:

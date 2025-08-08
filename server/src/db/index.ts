@@ -9,6 +9,7 @@ const pool = new Pool({
   user: constants.USER,
   password: constants.PASSWORD,
   database: constants.DATABASE,
+  ssl: constants.SSL,
   max: 20,
   idleTimeoutMillis: 30000,
   connectionTimeoutMillis: 2000,

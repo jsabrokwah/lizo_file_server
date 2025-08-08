@@ -3,11 +3,12 @@ dotenv.config()
 
 export default {
     // Database variables 
-    HOST: process.env.HOST,
-    PORT: process.env.PORT,
-    DATABASE: process.env.DATABASE,
-    USER: process.env.USER,
-    PASSWORD: process.env.PASSWORD,
+    HOST: process.env.DB_HOST,
+    PORT: process.env.DB_PORT,
+    DATABASE: process.env.DB_NAME,
+    USER: process.env.DB_USER,
+    PASSWORD: process.env.DB_PASSWORD,
+    SSL: process.env.DB_SSL === 'true' ? { rejectUnauthorized: false } : false,
 
     // Server variables
     SERVER_PORT: process.env.SERVER_PORT,
